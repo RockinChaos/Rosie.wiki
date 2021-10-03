@@ -3,6 +3,8 @@ Rosie Wiki
 
 <p align="center">
 Rosie-v1.0.7
+</p>
+<p align="center">
 10/02/2021
 </p>
 
