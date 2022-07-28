@@ -10,6 +10,8 @@ Rosie-v1.1.0
 
 ## Changelog
 
+First off, I apologize if you end up here after the update wondering why your bot does not function. This is due to the slash command migration required by ALL discord bots. To use Rosie, either interactable messages or slash commands must be used. I originally planned to send every admin of a server a short DM explaining this but it is against ToS as it is considered SPAM. Please understand and view the following information below.
+
 **Overview:**
 * Commands have been migrated to slash commands.
 * Slash commands now have their own categories.
