@@ -21,4 +21,6 @@ Rosie-v1.1.0
 * Ticket logs can now be directly downloaded for easy HTML viewing.
 * Added NSFW schedule to config.
   * Randomized NSFW images can be sent every x second(s) to a specified channel.
+* Added Privacy Policy; https://craftationgaming.com/api/discord/bots/rosie/site/privacy-policy/
+  * This is per Discord's Policy to be approved for (ticket logs).
 * Various other bug fixes and optimizations.
