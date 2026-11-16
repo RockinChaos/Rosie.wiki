@@ -1,5 +1,3 @@
-# Stars
-
 Stars reward members for participating in a server. Members earn **stardust** through chatting. When they reach a configured requirement, they earn a star and any roles attached to that reward.
 
 ## Check your progress
