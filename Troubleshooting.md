@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Start with the message Rosie shows. It often names the missing permission or setting. Administrators can check **/setup > Config > Permissions**, then press **Refresh** after making a change.
 
 ## Commands do not appear
