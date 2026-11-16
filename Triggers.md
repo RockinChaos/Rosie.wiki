@@ -1,5 +1,3 @@
-# Triggers
-
 Triggers let Rosie answer messages that contain phrases you choose. They are useful for repeated questions such as how to verify or where to find the rules.
 
 ## Create an automatic reply
