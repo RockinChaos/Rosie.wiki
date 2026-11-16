@@ -1,5 +1,3 @@
-# Role Buttons
-
 A **role button** lets members add or remove roles themselves, such as `Announcements`, `Game Nights`, or an interest group.
 
 ## Use a role button
