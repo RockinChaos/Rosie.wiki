@@ -18,10 +18,11 @@ Rosie gives your Discord community an easier way to handle support, choose roles
 | Answer common questions automatically | [Triggers](https://github.com/RockinChaos/Rosie/wiki/Triggers) |
 | Reward members for chatting | [Stars](https://github.com/RockinChaos/Rosie/wiki/Stars) |
 | Set up a spam trap | [Moderation](https://github.com/RockinChaos/Rosie/wiki/Moderation) |
-| Configure logs, cleanup, or adult content | [Server Settings](https://github.com/RockinChaos/Rosie/wiki/Server-Settings) |
+| Configure logs, cleanup, or colors | [Server Settings](https://github.com/RockinChaos/Rosie/wiki/Server-Settings) |
 | Personalize Rosie's messages | [Message Templates](https://github.com/RockinChaos/Rosie/wiki/Message-Templates) |
 | Fix access or missing permissions | [Permissions](https://github.com/RockinChaos/Rosie/wiki/Permissions) |
 | Solve a problem | [Troubleshooting](https://github.com/RockinChaos/Rosie/wiki/Troubleshooting) |
+| Read the rules for using Rosie | [Terms of Service](https://github.com/RockinChaos/Rosie/wiki/Terms-of-Service) |
 | Understand how Rosie handles information | [Privacy Policy](https://github.com/RockinChaos/Rosie/wiki/Privacy-Policy) |
 
 ## For members
