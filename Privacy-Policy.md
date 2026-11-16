@@ -1,4 +1,4 @@
-**Last updated: November 14th 2026**
+**Last updated: November 16th 2026**
 
 Rosie is a Discord bot maintained by RockinChaos. "We," "us," and "our" mean Rosie's operator, RockinChaos. This policy explains what information Rosie uses, keeps, and shares while providing its features.
 
@@ -90,8 +90,6 @@ Rosie's operator can access its saved records and diagnostic logs. Hosting provi
 Discord handles accounts, messages, and uploaded files under the [Discord Privacy Policy](https://discord.com/privacy).
 
 When bot-listing integrations are configured, Rosie sends its bot identifier and aggregate server, cached-user, and connection counts to top.gg, discord.bots.gg, and Discord Bot List. These statistics do not include individual user or server IDs, message content, or transcripts.
-
-Image features may request media from CraftationGaming, NekoBot, PurrBot, and Nekos API. These requests choose media without sending ticket messages or Discord user IDs. Viewing external media or opening links can contact the relevant provider.
 
 Opening a transcript can load remote avatars, icons, emojis, or media from their hosts. Those hosts may receive your IP address and browser request information.
 
