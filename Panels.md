@@ -1,5 +1,3 @@
-# Panels
-
 A **panel** is a Discord message with buttons. It can hold [ticket buttons](https://github.com/RockinChaos/Rosie/wiki/Tickets), [role buttons](https://github.com/RockinChaos/Rosie/wiki/Role-Buttons), or both.
 
 ## Create a panel
