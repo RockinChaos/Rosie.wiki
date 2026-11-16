@@ -1,5 +1,3 @@
-# Using Setup
-
 Run `/setup` in your server to configure Rosie. You need **Administrator**, and the menu is private to you.
 
 ## Where to find each feature
