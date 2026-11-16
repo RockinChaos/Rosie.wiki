@@ -51,6 +51,6 @@ The warning's count button shows this server's count for its selected action. Cl
 
 ## Logs and disabling the trap
 
-Incident logs can include the triggering message, member details, attachment details, and action result. Keep the destination private and read the [Privacy Policy](https://github.com/RockinChaos/Rosie/wiki/Privacy-Policy).
+Incident logs can include the triggering message, member details, attachment details, and action result. If the author has used `/privacy` to opt out of message logging, the message text and attachment details are omitted. The moderation action and incident information remain. Keep the destination private and read the [Privacy Policy](https://github.com/RockinChaos/Rosie/wiki/Privacy-Policy).
 
 To stop enforcement, reopen **General**, turn off **Enable Honeypot**, and save. To keep observing without enforcement, leave it enabled with **Test Mode** on instead.
