@@ -1,5 +1,3 @@
-# Message Templates
-
 You can personalize the messages Rosie sends when members open tickets, click role buttons, earn stars, or trigger automatic replies.
 
 ## Write a styled message
