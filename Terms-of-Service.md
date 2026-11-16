@@ -90,6 +90,8 @@ We may restrict or suspend access to address violations of these terms, abuse, s
 
 You can stop interacting with Rosie at any time. Authorized administrators can disable features or remove the bot. Removal and data cleanup are subject to the behavior and limits described in the Privacy Policy.
 
+A server blacklisted by the operator loses its saved Rosie server settings and ticket records. Rosie leaves and will leave again if re-added while the blacklist remains. Removing a blacklist does not restore deleted settings. Abuse reports and blacklist records are retained separately as described in the Privacy Policy.
+
 Contact us if you believe an operator-imposed restriction was mistaken. For a server's own moderation actions, contact its staff.
 
 ## Warranties and Liability
@@ -107,6 +109,8 @@ We will publish updates on this page and change the date above. For material cha
 If a provision cannot be enforced, the remaining provisions continue to apply to the extent permitted by law. A delay in enforcing a provision does not waive it. Provisions concerning content rights, privacy requests, use restrictions, and liability continue after use ends to the extent relevant and lawful. Nothing in these terms removes rights or remedies that applicable law does not allow you to waive.
 
 ## Contact and Reports
+
+To report a server for abusing Rosie, use `/report`, provide its server ID, and explain the abuse. Reports go to the bot owner for review. See [Reporting Abuse](https://github.com/RockinChaos/Rosie/wiki/Reporting-Abuse).
 
 For questions, service restrictions, security concerns, or reports of abuse or prohibited content, contact **RockinChaos** through the Rosie [support server](https://discord.gg/D5FnJ7C). We will review reports and take appropriate action.
 
