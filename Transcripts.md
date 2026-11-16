@@ -1,5 +1,3 @@
-# Transcripts
-
 A transcript is a readable record of a ticket conversation. Rosie sends it as an `.html` file in Discord when a ticket closes or merges and a delivery destination applies.
 
 ## Read a transcript
