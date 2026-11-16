@@ -1,5 +1,3 @@
-# Commands
-
 Type `/` in Discord and choose Rosie. Discord shows the choices for each command. Run `/help` to browse Rosie's commands and their usage details.
 
 The options below are the fields Discord offers after you choose a command. Select members, channels, and issue types from Discord's suggestions.
