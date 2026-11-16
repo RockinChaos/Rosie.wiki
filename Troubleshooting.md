@@ -44,6 +44,14 @@ If no transcript destination was configured, or no eligible recipient remained w
 
 Transcripts keep filenames and other attachment details, without copies or download links for the original uploads. Save needed files before closing a ticket. A transcript also cannot recover a message already deleted from Discord.
 
+## My transcript shows anonymous message placeholders
+
+Check your **Message logging** preference with `/privacy`. Opted-out messages use a generic author and avatar with **Message logging opted out.** in place of the content. Attachments show only their type. Forwarded content can also be generalized if Rosie cannot identify its author. Opting back in applies to future transcript generation and does not change files already delivered.
+
+## Rosie leaves immediately after being invited
+
+The server may be blacklisted by Rosie's operator. A blacklist clears that server's saved Rosie settings and makes Rosie leave again if re-added. Contact the [support server](https://discord.gg/D5FnJ7C) if you believe the restriction is mistaken. Server administrators cannot remove an operator blacklist.
+
 ## A role button or star reward cannot assign a role
 
 Check **Manage Roles** and move Rosie's role above the selected roles. Roles controlled by Discord or an integration cannot be assigned by Rosie.
