@@ -7,10 +7,12 @@ The options below are the fields Discord offers after you choose a command. Sele
 | Command | What it does | Who can use it |
 | --- | --- | --- |
 | `/help` | Browse commands and view help, website, support, and About controls. | Members; also available in DMs. |
+| `/privacy` | Opt out of message logging across servers, or opt back in. | Members; also available in DMs. |
+| `/report` | Report a server for abusing Rosie, with its ID and details. | Members; also available in DMs. |
 | `/setup` | Configure Rosie through private menus. | Server administrators. |
 | `/stars` | Show your stars and stardust in this server. | Members in a server. |
 
-The About control in `/help` shows bot information and has an Updates link. Shutdown is an operator-only control, not a server setup command.
+The About control in `/help` shows bot information and has an Updates link. Use `/privacy` for your message logging preference and `/report` for the [abuse report form](https://github.com/RockinChaos/Rosie/wiki/Reporting-Abuse).
 
 ## Open and close tickets
 
