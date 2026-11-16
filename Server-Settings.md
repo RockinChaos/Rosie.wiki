@@ -33,4 +33,4 @@ To stop cleanup in a channel, deselect it and save. A blank lifetime keeps exist
 
 Return to **Config > Permissions** to check what each feature needs and Rosie's current access.
 
-**Config > Reset** removes this server's saved Rosie data after typed confirmation. It is not needed to fix an individual setting and does not delete any existing Discord logs, DM, or downloaded transcripts.
+**Config > Reset** removes this server's saved Rosie data after typed confirmation. Global personal message logging preferences, abuse reports, and server blacklists remain separate. It is not needed to fix an individual setting and does not delete any existing Discord logs, DM, or downloaded transcripts.
