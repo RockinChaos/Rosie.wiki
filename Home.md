@@ -23,6 +23,8 @@ Rosie gives your Discord community an easier way to handle support, choose roles
 | Fix access or missing permissions | [Permissions](https://github.com/RockinChaos/Rosie/wiki/Permissions) |
 | Solve a problem | [Troubleshooting](https://github.com/RockinChaos/Rosie/wiki/Troubleshooting) |
 | Read the rules for using Rosie | [Terms of Service](https://github.com/RockinChaos/Rosie/wiki/Terms-of-Service) |
+| Change my message logging preference | Use `/privacy`; see [Transcripts](https://github.com/RockinChaos/Rosie/wiki/Transcripts). |
+| Report a server for abusing Rosie | [Reporting Abuse](https://github.com/RockinChaos/Rosie/wiki/Reporting-Abuse) |
 | Understand how Rosie handles information | [Privacy Policy](https://github.com/RockinChaos/Rosie/wiki/Privacy-Policy) |
 
 ## For members
