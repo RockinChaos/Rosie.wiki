@@ -21,6 +21,7 @@
 
 - [Permissions](https://github.com/RockinChaos/Rosie/wiki/Permissions)
 - [Troubleshooting](https://github.com/RockinChaos/Rosie/wiki/Troubleshooting)
+- [Reporting Abuse](https://github.com/RockinChaos/Rosie/wiki/Reporting-Abuse)
 - [Changelog](https://github.com/RockinChaos/Rosie/wiki/Changelog)
 - [Terms of Service](https://github.com/RockinChaos/Rosie/wiki/Terms-of-Service)
 - [Privacy Policy](https://github.com/RockinChaos/Rosie/wiki/Privacy-Policy)
