@@ -1,5 +1,3 @@
-# Getting Started
-
 **For server administrators.** You can set up Rosie entirely in Discord.
 
 ## 1. Add Rosie
