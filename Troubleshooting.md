@@ -4,7 +4,7 @@ Start with the message Rosie shows. It often names the missing permission or set
 
 Confirm Rosie is in the server, try a channel you can access, and check Discord's command permissions. `/setup`, `/ticket`, `/ticket-mod`, and `/stars` need a server, rather than a DM.
 
-`/setup` requires **Administrator**. Staff commands may be hidden by Discord's command permissions. Adult commands depend on Discord's age restrictions and the server's settings. Reopen Discord if its command list appears stale after an update.
+`/setup` requires **Administrator**. Staff commands may be hidden by Discord's command permissions. Reopen Discord if its command list appears stale after an update.
 
 Use the current names in [Commands](https://github.com/RockinChaos/Rosie/wiki/Commands).
 
@@ -62,11 +62,9 @@ Check **Enable Honeypot**, its selected channel, **Test Mode**, and the saved ac
 
 Test Mode logs triggers without enforcement. To check logs, use a willing non-exempt member while Test Mode is on. For live actions, check **Permissions > Honeypot** and Rosie's role position.
 
-## Messages or scheduled images keep appearing or disappearing
+## Messages keep disappearing
 
 For cleanup, review **Config > Settings > Purge Settings**. Messages become eligible at their configured age, then are removed during a later check. Pinned messages and registered panels remain.
-
-For adult images, review **Scheduled NSFW Images**. Disabling NSFW commands does not stop automatic schedules; deselect their posting channels and save.
 
 ## Still need help?
 
