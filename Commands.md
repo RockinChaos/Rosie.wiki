@@ -61,15 +61,3 @@ These commands require **Moderate Members** in a server. They are also available
 | `/create embed` | `image` | Open a form for a styled message with a title, description, footer, and color. |
 
 Run the command in the channel where the message should appear. Submitting the form sends the message there. With an image and description, the embed shows a thumbnail; an image without a description appears as its main image.
-
-## Adult content commands (18+)
-
-In servers, these commands require an **age-restricted channel** and enabled NSFW commands. Discord may also limit access. The NSFW section of `/help` is hidden outside eligible server channels, including in DMs.
-
-| Commands | Options |
-| --- | --- |
-| `/hentai`, `/boobs`, `/cum`, `/thigh`, `/tentacles` | None. Request media in the named category. |
-| `/kitsune`, `/neko`, `/yuri`, `/pussy` | None. Request media in the named category. |
-| `/fuck` | `user` (required). Select the target of the adult action message. |
-
-Administrators can control these commands in **/setup > Config > Settings > General Settings**. Automatic adult image schedules have their own settings. See [Server Settings](https://github.com/RockinChaos/Rosie/wiki/Server-Settings).
