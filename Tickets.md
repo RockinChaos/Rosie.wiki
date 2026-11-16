@@ -1,5 +1,3 @@
-# Tickets
-
 Tickets give a member and your support staff a separate channel to discuss an issue. A ticket type can have its own button, staff roles, category, ticket embed message, and closing options.
 
 ## Open a ticket
