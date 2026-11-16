@@ -1,5 +1,3 @@
-# Permissions
-
 Rosie needs access to the places where you want it to work. A permission allowed on its server role can still be blocked in an individual channel.
 
 ## Check Rosie's access
