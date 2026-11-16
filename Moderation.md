@@ -1,5 +1,3 @@
-# Moderation
-
 Rosie's optional **honeypot** is a clearly marked channel where members should never post. It can help stop spam from compromised accounts or regular accounts used for automated spam.
 
 **Any message from a non-exempt member in the enabled trap triggers its selected action.** Rosie does not decide whether that message looks like spam. Explain the channel clearly to your members.
