@@ -11,7 +11,7 @@ Run `/setup` in your server to configure Rosie. You need **Administrator**, and 
 | **Triggers** | Automatic replies to phrases you choose. |
 | **Stars** | Participation rewards, stardust requirements, and reward roles. |
 | **Moderation > Honeypot** | A trap channel, its warning, moderation action, and rejoin options. |
-| **Config > Settings** | General appearance, activity logs, cleanup, and adult content options. |
+| **Config > Settings** | General appearance, activity logs, and cleanup. |
 | **Config > Permissions** | Feature requirements and Rosie's access. |
 | **Config > Reset** | Remove this server's saved Rosie data after confirmation. |
 
