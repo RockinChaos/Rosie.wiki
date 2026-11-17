@@ -10,6 +10,7 @@ Rosie receives information from Discord and from commands, forms, buttons, and m
 
 - **Account and server details:** Discord user, server, channel, role, and message IDs; usernames and display names; avatar and server icon links; membership; and roles and permissions. Rosie may temporarily hold member details even when someone has not used a command.
 - **Settings and submitted content:** Server settings, buttons, panels, message templates, trigger phrases and responses, selected roles and channels, and content entered into commands or forms. Ticket subjects, descriptions, closing reasons, selected message text, and solution replies can appear in ticket messages and transcripts.
+- **Personal preferences and abuse reports:** Your user ID and global message logging preference; server reports with the reporting user ID, reported server ID, submitted details, time, and review status; and server blacklist records with the server ID, reason, action time, and acting owner ID.
 - **Ticket records:** The ticket channel, its type and number, opener, explicitly added participants, and information needed for closing, transcript delivery, and scheduled actions.
 - **Stars and triggers:** Member IDs, stardust progress, earned stars, reward settings, and trigger use counts. Rosie reads messages to match enabled triggers and award participation rewards.
 - **Honeypot records:** Trap settings, warning messages, action counts, and user IDs and times needed for rejoin protection or unfinished softban recovery. Triggering messages are read to carry out the selected action and produce optional incident logs.
@@ -33,7 +34,7 @@ Other features can still process messages and produce their own records, such as
 
 An enabled honeypot can kick, softban, or permanently ban a member who posts in its trap channel, with optional message cleanup for up to seven days. Test Mode records triggers without enforcement.
 
-Optional incident logs can copy the triggering text, account and member details, attachment details, and action result into the chosen Discord log channel. The honeypot does not keep a separate general message-text history on Rosie's host.
+Optional incident logs can copy the triggering text, account and member details, attachment details, and action result into the chosen Discord log channel. When the author has opted out of message logging, Rosie omits the message text and attachment details while retaining the incident and action information. The honeypot does not keep a separate general message-text history on Rosie's host.
 
 Optional reinvite DMs contain an explanation and a short-lived server invite. The public warning's count button gives a private explanation and server/global totals, without revealing other servers' identities or incident contents.
 
