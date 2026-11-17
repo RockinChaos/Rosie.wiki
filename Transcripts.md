@@ -31,6 +31,12 @@ Rosie reads the ticket history it can access at the time of closing. This can in
 
 A transcript cannot recover messages already deleted from Discord. It records the available message text when generated, rather than a complete history of every edit.
 
+## Message logging preference
+
+Run `/privacy` to **Opt out** or **Opt in**. Your choice applies across all servers using Rosie and survives leaving a server.
+
+This preference does not remove the messages from Discord or erase transcripts already delivered. Ticket details, closing reasons, other participants' names and IDs, and content deliberately submitted through ticket forms can still appear. It does not change who receives a transcript. See the [Privacy Policy](https://github.com/RockinChaos/Rosie/wiki/Privacy-Policy) for the other records Rosie keeps.
+
 ## If delivery fails
 
 When an eligible participant cannot receive DMs, Rosie can leave a fallback copy in the ticket. Its **Transcript Fallback Duration** is at least one hour. Collect the file while the channel is available.
