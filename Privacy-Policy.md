@@ -64,6 +64,14 @@ Ordinary tickets can close without a transcript when there is no configured log 
 
 Transcript destinations can have different access from the original ticket. Anyone who can read the destination or has downloaded a copy can read or share it. Deleting the ticket does not delete delivered copies. These statements describe current transcript creation, not the deletion of copies created by older versions.
 
+## Message Logging Preference and Abuse Reports
+
+Use `/privacy` to opt out or opt back in. This personal preference applies across servers to new ticket transcripts, reply previews, message-based ticket context, and honeypot incident logs.
+
+The preference does not stop Rosie from processing messages to run its features, change moderation actions, erase messages from Discord, or remove previously delivered copies. Ticket and participant information, closing reasons, content deliberately submitted through forms, and other activity records can still be kept. It does not change transcript recipient eligibility.
+
+Use `/report` to report a server for abusing Rosie. Rosie saves your account ID, the server ID, your details, the submission time, and review status for the bot owner to investigate and act on. Reports are reviewed through owner-only controls, are not sent to the reported server by this feature, and do not automatically blacklist a server. Avoid including unnecessary personal information.
+
 ## Storage and Retention
 
 Rosie keeps settings, ticket records, star progress, trigger counts, and moderation records. Temporary information and unsaved setup drafts are held while Rosie is running.
@@ -71,7 +79,8 @@ Rosie keeps settings, ticket records, star progress, trigger counts, and moderat
 There is no single automatic expiry period for all saved records. The current cleanup behavior includes:
 
 - Ticket records are removed after successful channel deletion or when Rosie handles the channel-deletion event.
-- When Rosie handles removal from a server, it clears that server's active saved bot records.
+- When Rosie handles removal from a server, it clears that server's active saved bot records. Blacklisting also clears its server settings and ticket records. Global message logging preferences, abuse reports, and blacklist records are kept separately and survive server removal or reset.
+- Opting back in removes your saved opt-out preference. Reviewing a report changes its status without deleting its contents. Reports and blacklist records have no automatic expiry. The owner can remove a blacklist, which does not restore deleted server settings.
 - Leaving a server does not automatically erase every record associated with your user ID, including star records.
 - Honeypot rejoin protection waits up to 28 days for a return. After a return, its fixed timeout deadline can remain for up to 28 further days. Disabling protection clears its pending bot records. Unfinished softban recovery records remain until resolved, or the server's data is reset or removed.
 - Diagnostic logs rotate daily and by size. By default, Rosie retains 30 archived log files plus the active log. The operator can change this file count. It is not a guaranteed number of days, and failed cleanup can leave files longer.
@@ -97,6 +106,8 @@ Opening a transcript can load remote avatars, icons, emojis, or media from their
 The public wiki is hosted by GitHub, whose handling of visitor information is covered by the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Rosie does not add advertising trackers or analytics scripts to these Markdown pages or its generated transcripts. Linked services have their own privacy practices.
 
 ## Your Choices and Deletion Requests
+
+You can change your message logging preference with `/privacy` at any time.
 
 Administrators can use `/setup` to change available logs, transcript destinations, triggers, rewards, moderation, and other features. They should limit access to private records and explain their server's practices to members.
 
