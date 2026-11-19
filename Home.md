@@ -2,7 +2,7 @@ Rosie gives your Discord community an easier way to handle support, choose roles
 
 **New to Rosie?** Start with [Getting Started](https://github.com/RockinChaos/Rosie/wiki/Getting-Started). Already using Rosie? Type `/help` in Discord to browse commands available to you.
 
-[Invite Rosie](https://discord.com/oauth2/authorize?client_id=734376116810285078&permissions=1100854193232&scope=bot%20applications.commands) | [Get Support](https://discord.gg/D5FnJ7C) | [What's Changed](https://github.com/RockinChaos/Rosie/wiki/Changelog)
+[Invite Rosie](https://discord.com/oauth2/authorize?client_id=734376116810285078&permissions=1374659538071&scope=bot%20applications.commands) | [Get Support](https://discord.gg/D5FnJ7C) | [What's Changed](https://github.com/RockinChaos/Rosie/wiki/Changelog)
 
 ## Find what you need
 
