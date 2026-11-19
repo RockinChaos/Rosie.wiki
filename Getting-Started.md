@@ -2,7 +2,7 @@
 
 ## 1. Add Rosie
 
-1. [Invite Rosie](https://discord.com/oauth2/authorize?client_id=734376116810285078&permissions=1100854193232&scope=bot%20applications.commands).
+1. [Invite Rosie](https://discord.com/oauth2/authorize?client_id=734376116810285078&permissions=1374659538071&scope=bot%20applications.commands).
 2. Choose your server and review the permissions Discord asks you to allow.
 3. Open a server channel and type `/help`.
 
