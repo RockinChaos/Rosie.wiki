@@ -9,7 +9,6 @@ For activity logs, choose an **Activity Log Channel** and the events to record:
 | Option | What appears in the log |
 | --- | --- |
 | **Member Joins and Departures** | Members joining or leaving the server. This does not track their online status. |
-| **Slash Commands** | Recorded command activity, including supplied command options. |
 | **Star Awards** | New star awards after logging is enabled. |
 
 Ticket transcripts and role-button activity logs have separate destinations in their own setup pages. Choosing an activity channel does not set the ticket transcript channel.
