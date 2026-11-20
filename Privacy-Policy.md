@@ -1,4 +1,4 @@
-**Last updated: November 19th 2026**
+**Last updated: November 20th 2026**
 
 Rosie is a Discord bot maintained by RockinChaos. "We," "us," and "our" mean Rosie's operator, RockinChaos. This policy explains what information Rosie uses, keeps, and shares while providing its features.
 
@@ -14,7 +14,7 @@ Rosie receives information from Discord and from commands, forms, buttons, and m
 - **Ticket records:** The ticket channel, its type and number, opener, explicitly added participants, and information needed for closing, transcript delivery, and scheduled actions.
 - **Stars and triggers:** Member IDs, stardust progress, earned stars, reward settings, and trigger use counts. Rosie reads messages to match enabled triggers and award participation rewards.
 - **Honeypot records:** Trap settings, warning messages, action counts, and user IDs and times needed for rejoin protection or unfinished softban recovery. Triggering messages are read to carry out the selected action and produce optional incident logs.
-- **Operational records:** Diagnostic logs and records used to avoid repeated automatic actions. Logs can include server names and IDs, relevant user or channel IDs, command or interaction names, timings, errors, and information included in error details.
+- **Operational records:** Diagnostic logs and records used to avoid repeated automatic actions. Logs can include channel IDs, interaction names, timings, errors, and information included in error details.
 
 Rosie does not receive your Discord password, account email address, payment information, IP address, or device details through ordinary bot access. Information you choose to put into a message or support request can still be processed. Do not submit passwords, access tokens, payment details, or other sensitive information.
 
@@ -26,7 +26,7 @@ Rosie does not sell Discord data, use it for advertising, or use message content
 
 ### Activity Logs
 
-When administrators enable them, activity logs can record member joins and departures, commands and their supplied options, and new star awards. Role-button logs can record role additions and removals. These are posted to the destinations chosen for those features.
+When administrators enable them, activity logs can record member joins and departures and new star awards. Role-button logs can record role additions and removals. These are posted to the destinations chosen for those features.
 
 Other features can still process messages and produce their own records, such as ticket transcripts, trigger replies, and honeypot incident logs.
 
@@ -49,18 +49,18 @@ When delivery applies to a closing or merged ticket, Rosie reads the ticket hist
 
 **Rosie does not download or archive the original attachment files as part of transcript creation.** Their details appear without original-file download buttons or previews. Avatars, icons, emojis, stickers, and supported external media may still use remotely hosted images.
 
-The current transcript system creates files temporarily and uploads them directly to Discord. It does not save a transcript archive on Rosie's host or publish new transcripts on a Rosie website.
+Rosie creates transcript files temporarily and attaches them to its closing or merge embed in Discord. It does not save a transcript archive on Rosie's host or publish new transcripts on a Rosie website.
 
 Transcripts may go to:
 
 - The server's configured transcript channel.
 - The destination ticket during a merge.
 - DMs to the eligible opener and explicitly added participants, when participant delivery is enabled. Recipients must still be server members and have ticket access when delivery is checked.
-- The source ticket as a fallback if enabled participant delivery fails.
+- The source ticket if a participant DM fails and fallback is enabled.
 
 Staff do not receive participant DMs solely because their roles give them ticket access. They may still read a server log channel or fallback message.
 
-Ordinary tickets can close without a transcript when there is no configured log destination and participant delivery is disabled, or when DMs are the only destination, and nobody remains eligible. A merge still requires delivery to its destination ticket.
+Ordinary tickets can close without a transcript when no destination is configured. If DMs are the only destination, a ticket can also close without a transcript when nobody remains eligible or when every DM fails and fallback is disabled. A merge requires delivery to its destination ticket.
 
 Transcript destinations can have different access from the original ticket. Anyone who can read the destination or has downloaded a copy can read or share it. Deleting the ticket does not delete delivered copies. These statements describe current transcript creation, not the deletion of copies created by older versions.
 
@@ -93,7 +93,7 @@ We handle verified deletion requests for records and copies within our control a
 
 Discord receives the information needed to perform bot actions and deliver messages and files. Within a server, access follows channel permissions and destinations chosen by administrators. Staff, ticket participants, and transcript recipients can receive information as explained above.
 
-Rosie's operator can access its saved records and diagnostic logs. Hosting providers may have access as part of providing infrastructure. Bot messages and transcript files are not end-to-end encrypted. We may disclose information when required by applicable law.
+Rosie's operator can access its saved records and diagnostic logs. Bot messages and transcript files are not end-to-end encrypted. We may disclose information when required by applicable law.
 
 ## External Services
 
