@@ -1,4 +1,4 @@
-**Last updated: November 16th 2026**
+**Last updated: November 19th 2026**
 
 Rosie is a Discord bot maintained by RockinChaos. "We," "us," and "our" mean Rosie's operator, RockinChaos. This policy explains what information Rosie uses, keeps, and shares while providing its features.
 
@@ -9,7 +9,7 @@ This policy covers the Rosie service we operate. Server administrators choose wh
 Rosie receives information from Discord and from commands, forms, buttons, and messages. Its access depends on Discord permissions and enabled features.
 
 - **Account and server details:** Discord user, server, channel, role, and message IDs; usernames and display names; avatar and server icon links; membership; and roles and permissions. Rosie may temporarily hold member details even when someone has not used a command.
-- **Settings and submitted content:** Server settings, buttons, panels, message templates, trigger phrases and responses, selected roles and channels, and content entered into commands or forms. Ticket subjects, descriptions, closing reasons, selected message text, and solution replies can appear in ticket messages and transcripts.
+- **Settings and submitted content:** Server settings, buttons, panels, message templates, trigger phrases and responses, selected roles and channels, and content entered into commands or forms. Ticket subjects, descriptions, closing reasons, selected message text, and solution replies can appear in ticket messages and transcripts. Rosie downloads files submitted through ticket and message creation forms to repost them in the ticket or where you ran `/create`.
 - **Personal preferences and abuse reports:** Your user ID and global message logging preference; server reports with the reporting user ID, reported server ID, submitted details, time, and review status; and server blacklist records with the server ID, reason, action time, and acting owner ID.
 - **Ticket records:** The ticket channel, its type and number, opener, explicitly added participants, and information needed for closing, transcript delivery, and scheduled actions.
 - **Stars and triggers:** Member IDs, stardust progress, earned stars, reward settings, and trigger use counts. Rosie reads messages to match enabled triggers and award participation rewards.
@@ -36,7 +36,7 @@ An enabled honeypot can kick, softban, or permanently ban a member who posts in 
 
 Optional incident logs can copy the triggering text, account and member details, attachment details, and action result into the chosen Discord log channel. When the author has opted out of message logging, Rosie omits the message text and attachment details while retaining the incident and action information. The honeypot does not keep a separate general message-text history on Rosie's host.
 
-Optional reinvite DMs contain an explanation and a short-lived server invite. The public warning's count button gives a private explanation and server/global totals, without revealing other servers' identities or incident contents.
+Optional reinvite DMs contain an explanation and a server invite. Rosie can send a saved invite link chosen by the server administrator or ask Discord to create a single-use invite for the recipient's account that expires after 24 hours. The public warning's count button gives a private explanation and server/global totals, without revealing other servers' identities or incident contents.
 
 ## Ticket Transcripts
 
