@@ -15,13 +15,13 @@ This page checks access; it does not change permissions for you. It cannot guara
 | Feature | Permissions or access to check |
 | --- | --- |
 | Messages, panels, and automatic replies | View Channel, Send Messages, and Embed Links in the destination. |
-| Tickets | Manage Channels and permission to set ticket access in the ticket categories and channels. |
+| Tickets | Manage Channels and permission to set ticket access in the ticket categories and channels. Opening form uploads also need Attach Files at the server level and in the new ticket channel. |
 | Reading ticket history | View Channel and Read Message History in the ticket. |
 | Sending transcripts | Send Messages, Embed Links, and Attach Files in the transcript or fallback channel. |
-| Role buttons and star rewards | Manage Roles, with Rosie's role above each role it will assign. |
+| Role buttons and star rewards | Manage Roles, with Rosie's role above each role it will assign. Choose roles without Administrator. |
 | Channel cleanup | Manage Messages, View Channel, and Read Message History in the selected channel. |
 | Honeypot actions | Kick Members for Kick; Ban Members for Softban or Permanent Ban. Rosie must be above the member it acts on. |
-| Honeypot extras | Moderate Members for rejoin timeouts, Create Invite for reinvite DMs, and Manage Channels for channel-name rotation. |
+| Honeypot extras | Moderate Members for rejoin timeouts, View Channel and Create Invite for generated reinvites, and Manage Channels for channel-name rotation. |
 
 Use the Discord Permissions page for the complete checks for your configured features and destinations.
 
@@ -36,6 +36,7 @@ Administrator does not override role order. Channel permissions and role order a
 - Members need access to the channel and permission to use application commands.
 - Configuring Rosie requires **Administrator**.
 - Staff ticket commands require **Moderate Members** or a configured **Authorized Role** for that ticket. Discord may also restrict command access.
+- Publishing with `/create` in a server requires **Moderate Members**.
 - Server administrators can see private ticket channels through their Administrator permission.
 
 Keep transcript and activity log channels private to the people who need them. Log destinations can have different access from the original ticket.
