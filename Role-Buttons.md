@@ -15,7 +15,7 @@ For a button with several roles, Rosie adds any you are missing. Once you have a
 5. Use the plus and minus preview buttons to check both messages.
 6. Save with the **green checkmark button**.
 
-Rosie needs **Manage Roles**, and its role must be above the roles it assigns. Avoid using self-service buttons for staff or other powerful roles.
+Rosie needs **Manage Roles**, and its role must be above the roles it assigns. Role buttons block roles with **Administrator**. Avoid using self-service buttons for staff or other powerful roles.
 
 The saved button is ready to be added to a [panel](https://github.com/RockinChaos/Rosie/wiki/Panels).
 
