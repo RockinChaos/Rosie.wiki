@@ -22,9 +22,9 @@ If a button was deleted, replace it with an available one in the panel. Rosie ne
 
 ## I cannot open a ticket
 
-Choose a ticket type from the **issue** suggestions or use its panel button. Fill in the required subject and reason.
+Choose a ticket type from the **issue** suggestions or use its panel button. Fill in the required fields, including **Attachment** if the ticket type requires one. If Rosie says the file is too large, reopen the form and choose a smaller file.
 
-If Rosie lists your existing tickets, you have reached that type's open-ticket limit. If ticket creation fails, an administrator should check the selected ticket category and **Permissions > Tickets**.
+If Rosie says you already have open tickets, you have reached that type's open-ticket limit. If ticket creation fails, an administrator should check the selected ticket category and **Permissions > Tickets**.
 
 ## A ticket will not close
 
@@ -54,7 +54,7 @@ The server may be blacklisted by Rosie's operator. A blacklist clears that serve
 
 ## A role button or star reward cannot assign a role
 
-Check **Manage Roles** and move Rosie's role above the selected roles. Roles controlled by Discord or an integration cannot be assigned by Rosie.
+Check **Manage Roles** and move Rosie's role above the selected roles. Role buttons and star rewards block roles with **Administrator**. Roles controlled by Discord or an integration cannot be assigned by Rosie.
 
 For an incomplete role-button result, check which changes succeeded before retrying. For an incomplete star reward, fix access and participate again so Rosie can retry it.
 
