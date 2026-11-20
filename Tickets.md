@@ -67,7 +67,7 @@ Ticket timers use **seconds**.
 | **Deletion Delay** | Wait before deleting a ticket being closed. `0` skips the wait. |
 | **Solution Response Window** | Allow time to respond to a proposed solution before automatic closure. `0` disables the automatic timer. |
 | **Locked Ticket Timeout** | Close after a lock confirmation remains unanswered. `0` disables the timer. |
-| **Transcript Fallback Duration** | Keep a completed fallback transcript in the ticket before deleting the channel when DMs fail. Minimum: `3600` (one hour). |
+| **Transcript Fallback Duration** | Keep the ticket available with a transcript when a participant DM fails. Use `0` to disable it, or set at least `3600` seconds (one hour). |
 
 The separate **Close Inactive Tickets After 48 Hours** option closes tickets with no new messages for 48 hours. Rosie also attempts to close a ticket when its opener leaves the server.
 
