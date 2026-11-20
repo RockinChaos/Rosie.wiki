@@ -3,13 +3,15 @@ Tickets give a member and your support staff a separate channel to discuss an is
 ## Open a ticket
 
 1. Click a ticket button on your server's panel, or use `/ticket new` and choose an **issue** type.
-2. Fill in the subject and reason. Your server may require both.
+2. Fill in the subject and reason. Your server may require both. If the form shows an **Attachment** field, you can upload one file.
 3. Submit the form and follow the **View** link to your ticket.
 4. Explain your issue and wait for the server's support staff.
 
-If you have reached the open-ticket limit for that type, Rosie shows your existing tickets. Continue in one of those tickets or ask staff for help.
+Rosie posts the attachment with the welcome message in the ticket. If Rosie says it could not post the file, upload it directly in the ticket.
 
-The opener, explicitly added members, and configured staff roles receive ticket access. Server administrators can also see tickets. Private tickets are not private from the server's administrators.
+If you have reached the open-ticket limit for that type, Rosie replies privately with links to tickets you can view. Continue in one of those tickets or ask staff for help.
+
+The opener, explicitly added members, and configured staff roles receive ticket access. Server administrators can also see tickets. Inherited category permissions can grant access to other roles or members.
 
 ## Close a ticket
 
@@ -41,11 +43,15 @@ Open **/setup > Reactables > Tickets**, then **Create** or **Edit**.
 | Section | What to set |
 | --- | --- |
 | **Button** | Button label, emoji, button color, channel prefix, and ticket embed message color. |
-| **Channels** | Ticket category, escalation category, and transcript channel. |
+| **Channels** | Ticket category, escalation category, transcript channel, and whether new tickets inherit category permissions. |
 | **Authorized Roles** | Staff roles that should see and manage this type of ticket. |
-| **Behavior** | Required reasons, transcript DMs, 48-hour inactivity closure, lock confirmation, mentions, queue order, ticket limits, and the next ticket number. |
+| **Behavior** | Required reasons, opening attachments, transcript DMs, 48-hour inactivity closure, lock confirmation, mentions, queue order, ticket limits, and the next ticket number. |
 | **Timers** | Empty-ticket, deletion, solution, lock, and transcript fallback timings. |
 | **Message** | Ticket embed title, description, footer, and images. |
+
+**Inherit Category Permissions** is on by default for new and existing ticket types. Rosie copies compatible category permission overrides when it opens a ticket. Turn this off to create future tickets using the access Rosie sets for the opener, the bot, and the authorized roles. Discord's **Administrator** access still applies.
+
+Opening attachments are off by default. In **Behavior**, turn on **Allow Attachments** to offer one optional file, or turn on **Require an Attachment** to make the upload mandatory. These settings apply to panel buttons and `/ticket new`. Rosie needs **Attach Files** at the server level and in the new ticket channel.
 
 Save with the **green checkmark button**. Add the button to a [panel](https://github.com/RockinChaos/Rosie/wiki/Panels) so members can use it.
 
@@ -57,7 +63,7 @@ Ticket timers use **seconds**.
 
 | Setting | What it means |
 | --- | --- |
-| **Empty Ticket Timeout** | Close a ticket that has received no member reply. `0` disables this timer. |
+| **Empty Ticket Timeout** | Close an empty ticket after this delay. A file successfully posted from the opening form counts as content. `0` disables this timer. |
 | **Deletion Delay** | Wait before deleting a ticket being closed. `0` skips the wait. |
 | **Solution Response Window** | Allow time to respond to a proposed solution before automatic closure. `0` disables the automatic timer. |
 | **Locked Ticket Timeout** | Close after a lock confirmation remains unanswered. `0` disables the timer. |
