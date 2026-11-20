@@ -35,9 +35,10 @@ Open **Cleanup & Rejoin**. These settings use **minutes**.
 | --- | --- |
 | **Delete Previous Messages** | Choose how far back to clean up, from `0` to `10080` minutes (seven days). `0` disables cleanup. |
 | **Rejoin Timeout** | For Kick or Softban, time out the member if they return. `0` disables it; maximum `40320` minutes (28 days). |
-| **Reinvite Channel** | Optionally send an explanation and a short-lived invite in a DM after Kick or Softban. |
+| **Reinvite Channel** | Choose where Rosie creates an invite to send by DM after Kick or Softban. It is valid for the recipient's account, expires after 24 hours, and can be used once. |
+| **Reusable Reinvite Link** | Supply an existing invite to this server for the DM. This link takes priority over **Reinvite Channel** and keeps the limits it was created with. |
 
-Kick cleanup does not clean other channels or child threads. Softban and Permanent Ban use server-wide cleanup for the selected period. Reinvite DMs can fail when the member blocks DMs.
+Kick cleanup does not clean other channels or child threads. Softban and Permanent Ban use server-wide cleanup for the selected period. To generate an invite, Rosie needs **View Channel** and **Create Invite** in the reinvite channel. Reinvite DMs can fail when the member blocks DMs.
 
 Rejoin protection waits up to 28 days for a return. Once the member returns, the timeout has a fixed end time; leaving and returning again does not restart it.
 
@@ -53,4 +54,4 @@ The warning's count button shows this server's count for its selected action. Cl
 
 Incident logs can include the triggering message, member details, attachment details, and action result. If the author has used `/privacy` to opt out of message logging, the message text and attachment details are omitted. The moderation action and incident information remain. Keep the destination private and read the [Privacy Policy](https://github.com/RockinChaos/Rosie/wiki/Privacy-Policy).
 
-To stop enforcement, reopen **General**, turn off **Enable Honeypot**, and save. To keep observing without enforcement, leave it enabled with **Test Mode** on instead.
+To stop enforcement, reopen **General**, turn off **Enable Honeypot**, and save. Rosie tries to mark the old warning **Inactive Honeypot** when you disable or move the trap. To keep observing without enforcement, leave it enabled with **Test Mode** on instead.
