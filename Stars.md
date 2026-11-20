@@ -12,7 +12,7 @@ Stardust is not awarded for every message, and sending messages rapidly does not
 
 1. Open **/setup > Stars > Create**.
 2. In **Star Reward**, choose a unique name and the **Required Stardust**.
-3. Select any **Reward Roles** you want to give.
+3. Select any **Reward Roles** you want to give. Star rewards block roles with **Administrator**.
 4. Write an **Announcement**, or leave it blank and customize the reward's styled **Message** instead.
 5. Preview, then save with the **green checkmark button**.
 
