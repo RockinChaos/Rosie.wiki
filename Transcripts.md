@@ -2,7 +2,7 @@ A transcript is a readable record of a ticket conversation. Rosie sends it as an
 
 ## Read a transcript
 
-1. Find the transcript file below Rosie's closing message, in your DMs, or in the server's transcript channel.
+1. Find the HTML file attached to Rosie's closing or merge embed in Discord.
 2. Download it and open it in a web browser.
 3. Use **Search**, the **Light Theme / Dark Theme** button, or **Print** as needed.
 
@@ -16,7 +16,7 @@ Administrators configure each ticket type under **/setup > Reactables > Tickets*
 | --- | --- |
 | **Channels > Transcript Channel** | The configured server channel. |
 | **Behavior > Send Transcripts to Opener** | DMs to the eligible opener and explicitly added human participants. |
-| Participant DMs fail | A fallback copy in the ticket. The channel stays temporarily so the copy can be collected. |
+| Participant DMs fail and fallback applies | A fallback copy attached to the closing embed in the ticket. |
 | Merge tickets | The destination ticket, so the conversation can continue there. |
 
 Participant DM recipients must still belong to the server and still have access to the ticket. Staff do not receive these DMs just because their roles give them access.
@@ -39,7 +39,7 @@ This preference does not remove the messages from Discord or erase transcripts a
 
 ## If delivery fails
 
-When an eligible participant cannot receive DMs, Rosie can leave a fallback copy in the ticket. Its **Transcript Fallback Duration** is at least one hour. Collect the file while the channel is available.
+When an eligible participant cannot receive a DM, **Transcript Fallback Duration** controls how long Rosie keeps the ticket available with a fallback copy. Use `0` to disable it or set at least `3600` seconds (one hour). Collect any fallback file while the channel is available.
 
 If a configured transcript channel is missing, access is blocked, or required file delivery fails, Rosie keeps the ticket available. Staff should check **/setup > Config > Permissions > Transcripts & Ticket Logs**, fix the destination, and retry closing.
 
