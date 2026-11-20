@@ -1,6 +1,6 @@
-**Last updated: November 16th 2026**
+**Last updated: November 20th 2026**
 
-These Terms of Service govern the use of the official Rosie Discord bot, a free hosted service operated by RockinChaos. "Rosie" and "the service" mean that hosted service. "We," "us," and "our" mean RockinChaos. "You" means the person using the service or the organization they are authorized to represent.
+These Terms of Service govern use of the official Rosie Discord bot, a free hosted service operated by RockinChaos. "Rosie" and "the service" mean that hosted service. "We," "us," and "our" mean RockinChaos. "You" means the person using the service or the organization they are authorized to represent.
 
 ## Acceptance and Eligibility
 
@@ -35,9 +35,9 @@ Server staff manage their own community rules and support decisions. Rosie's ope
 
 Rosie can create, manage, merge, close, and delete ticket channels. Configured timers and events, including inactivity or the opener leaving the server, can cause automatic closure. Closing or merging a ticket can permanently remove its Discord channel and messages.
 
-A private ticket is not private from server administrators or other people granted access. Transcripts can contain the available conversation, identities, and other message details. Depending on the server's settings and the action taken, Rosie may send copies to a transcript channel, a destination ticket, eligible participants' DMs, or a fallback message in the ticket. These destinations may have different readers from the original ticket.
+A private ticket is not private from server administrators or other people granted access. Transcripts can contain the available conversation, identities, and other message details. Depending on the server's settings and the action taken, Rosie may send copies to a transcript channel, a destination ticket, eligible participants' DMs, or a fallback message in the ticket when fallback is enabled. These destinations may have different readers from the original ticket.
 
-Ordinary tickets can close without a transcript when no transcript destination applies or when participant DMs are the only destination, and nobody remains eligible. Transcripts cannot recover deleted messages or any earlier version of edited text. They include attachment details, not copies of the original uploaded files.
+Ordinary tickets can close without a transcript when no destination applies. When DMs are the only destination, this can also happen if nobody remains eligible or if every DM fails and fallback is disabled. Transcripts cannot recover deleted messages or every earlier version of edited text. They include attachment details, not copies of the original uploaded files.
 
 Keep your own authorized copies of information and files you need before a ticket closes. Rosie is not a guaranteed backup or permanent archive. Deleting a ticket, resetting Rosie, or removing the bot does not delete copies already delivered to Discord, downloaded by recipients, or independently retained by others. You must not disclose private transcripts or logs without appropriate permission or another lawful basis.
 
@@ -68,7 +68,7 @@ Do not submit passwords, access tokens, payment details, protected health inform
 
 You retain your rights to content you supply. You must have the rights and permissions needed to submit that content and instruct Rosie to use it. You give us the limited permission needed to process, reproduce, store, display, and deliver it to operate the features you use or configure, consistent with the [Privacy Policy](https://github.com/RockinChaos/Rosie/wiki/Privacy-Policy) and applicable law. This does not grant us a general right to sell or reuse your content for unrelated purposes.
 
-The Privacy Policy explains Rosie's handling of information, recipients, retention, and access, correction, and deletion requests. Depending on enabled features, records can include command options, ticket conversations, and moderation incidents. You may be affected by a server's configured features even if you never use a command.
+The Privacy Policy explains Rosie's handling of information, recipients, retention, and access, correction, and deletion requests. Depending on enabled features, records can include ticket form submissions, ticket conversations, and moderation incidents. You may be affected by a server's configured features even if you never use a command.
 
 Agreement to these terms does not replace a lawful basis for processing personal information or waive anyone's privacy rights. Ending use or having access suspended does not remove your ability to make a privacy request.
 
@@ -98,13 +98,13 @@ Contact us if you believe an operator-imposed restriction was mistaken. For a se
 
 Rosie is provided free of charge, "AS IS" and "AS AVAILABLE." You use the service at your own risk. To the fullest extent permitted by applicable law, we disclaim all warranties, express or implied, including merchantability, fitness for a particular purpose, and noninfringement. We do not warrant that the service will be uninterrupted, secure, accurate, error-free, or suitable for your needs.
 
-To the fullest extent permitted by applicable law, RockinChaos is not liable for any loss, damage, cost, or expense arising out of or relating to access to, use of, inability to use, or reliance on Rosie. This exclusion covers direct, indirect, incidental, special, consequential, exemplary, and punitive damages, including loss of messages, files, or records, unintended moderation or role changes, lost profits, and business interruption. It applies regardless of the legal basis of a claim, including contract, negligence, or other tort, and even if we have been advised that such harm is possible.
+To the fullest extent permitted by applicable law, RockinChaos is not liable for any loss, damage, cost, or expense arising out of or relating to access to, use of, inability to use, or reliance on Rosie. This exclusion covers direct, indirect, incidental, special, consequential, exemplary, and punitive damages, including loss of messages, files or records, unintended moderation or role changes, lost profits, and business interruption. It applies regardless of the legal basis of a claim, including contract, negligence, or other tort, and even if we have been advised that such harm is possible.
 
 Nothing in these terms excludes or limits liability that applicable law does not allow to be excluded or limited, or removes rights that cannot lawfully be waived.
 
 ## Changes and General Terms
 
-We will publish updates on this page and change the date above. For material changes, we will provide reasonable advance notice through the support server or another available service notice, unless an earlier change is needed for legal or urgent security reasons. Changes apply prospectively, and we will seek your agreement where required by law. If you do not agree to the changed terms, stop using the affected service.
+We will publish updates on this page and change the date above. For material changes, we will provide reasonable advance notice through the support server or another available service notice, unless an earlier change is needed for legal or urgent security reasons. Changes apply prospectively, and we will seek your agreement where required by law. If you do not agree to changed terms, stop using the affected service.
 
 If a provision cannot be enforced, the remaining provisions continue to apply to the extent permitted by law. A delay in enforcing a provision does not waive it. Provisions concerning content rights, privacy requests, use restrictions, and liability continue after use ends to the extent relevant and lawful. Nothing in these terms removes rights or remedies that applicable law does not allow you to waive.
 
