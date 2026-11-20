@@ -36,7 +36,7 @@ If a required transcript failed, check the selected transcript destination and *
 
 The server may have disabled participant delivery. You must also still belong to the server and have ticket access. Staff roles alone do not add you to participant DMs.
 
-Check whether your Discord privacy settings allow DMs from Rosie. If delivery failed, look for a fallback file in the ticket while it is available, or ask staff about the configured transcript channel.
+Check whether your Discord privacy settings allow DMs from Rosie. If a DM fails and the ticket type has an active fallback, look for the file attached to the closing embed in the ticket. You can also ask staff about the configured transcript channel.
 
 If no transcript destination was configured, or no eligible recipient remained with no log destination, the ticket may have closed without a transcript. See [Transcripts](https://github.com/RockinChaos/Rosie/wiki/Transcripts).
 
