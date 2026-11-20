@@ -49,17 +49,17 @@ Right-click a member or message and look under **Apps**. On mobile, open the ite
 | --- | --- | --- |
 | **Create Ticket** | Member or message menu | Choose a ticket type and create a ticket for that member or the message's author. Message-based creation includes the selected message's text. |
 | **Add Ticket** | Member menu | Choose an available ticket to add that member to. |
-| **Locate Tickets** | Member menu | List matching tickets where both you and the member have direct ticket access. |
+| **Locate Tickets** | Member menu | Privately list tickets where you and the member both have direct ticket access and can still view the channel. |
 
-Creating a ticket for someone else or using **Add Ticket** requires Administrator or an Authorized Role for the chosen ticket type. A shortcut in the menu doesn't guarantee you can complete the action.
+Creating a ticket for someone else or using **Add Ticket** requires Administrator or an Authorized Role for the chosen ticket type.
 
 ## Create messages
 
 These commands require **Moderate Members** in a server. They are also available in DMs with Rosie.
 
-| Command | Optional attachment | What it does |
-| --- | --- | --- |
-| `/create message` | `file` | Open a form for a plain message and optionally include a file. |
-| `/create embed` | `image` | Open a form for a styled message with a title, description, footer, and color. |
+| Command | What the form accepts |
+| --- | --- |
+| `/create message` | A plain message and one optional upload in **File**. |
+| `/create embed` | A title, description, footer, color, and one optional image upload in **Image**. |
 
-Run the command in the channel where the message should appear. Submitting the form sends the message there. With an image and description, the embed shows a thumbnail; an image without a description appears as its main image.
+Run the command in the channel where the message should appear. Add any upload in the form, then submit it to publish. Rosie needs **Attach Files** in the destination channel to post an upload. An embed with a description shows the image as a thumbnail. An embed without a description shows it as the main image.
